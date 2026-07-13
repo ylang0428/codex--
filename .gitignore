@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/versions/
+
+# Build and test output
+dist/
+coverage/
+.next/
+.vinext/
+out/
+.vite/
+.turbo/
+.cache/
+outputs/
+work/
+
+# Cloud and deployment state
+.wrangler/
+.vercel/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Microsoft Office temporary lock files
+~$*
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# TypeScript incremental build state
+*.tsbuildinfo
+next-env.d.ts
+
+# Local project materials excluded from the public code repository
+/restaurant-menu/
+/【中心官网翻新改造】/
+/作者俱乐部旧系统安装包/
+/作者俱乐部服务系统投标书扫描件/
+/前期踏勘/
+/报价单/
+/需求文件/
+/需求表&招标文件/
+/项目跟进/

@@ -1,0 +1,39 @@
+{
+  "name": "qingdan-vue3",
+  "version": "0.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "start": "vite preview",
+    "test": "npm run build && vitest run --config vitest.config.ts",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .wrangler",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.2",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.37.1",
+    "@eslint/js": "^9.39.0",
+    "@types/node": "22.19.19",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/test-utils": "^2.4.6",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-plugin-vue": "^10.0.0",
+    "globals": "^16.0.0",
+    "happy-dom": "^20.0.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.0.0",
+    "vite": "8.0.13",
+    "vitest": "^4.0.0",
+    "vue-tsc": "^3.0.0",
+    "wrangler": "4.92.0"
+  },
+  "type": "module"
+}
